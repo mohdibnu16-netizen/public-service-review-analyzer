@@ -1,0 +1,51 @@
+{
+  "model_name": "svm",
+  "timestamp": "20261212_215248",
+  "metrics": {
+    "model_name": "svm",
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "confusion_matrix": [
+      [
+        200,
+        0
+      ],
+      [
+        0,
+        200
+      ]
+    ],
+    "classification_report": {
+      "negatif": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "positif": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      }
+    }
+  },
+  "best_params": {},
+  "model_file": "D:\\kelompok-karmila\\Public_Service_Review_Analyzer\\models\\svm_20261212_215248.pkl",
+  "vectorizer_file": "D:\\kelompok-karmila\\Public_Service_Review_Analyzer\\models\\vectorizer_20261212_215248.pkl"
+}
